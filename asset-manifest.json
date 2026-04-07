@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Railway/static/css/main.24605d45.css",
+    "main.js": "/Railway/static/js/main.ac2ea702.js",
+    "static/media/BG.jpg": "/Railway/static/media/BG.7183c210cdd474813adc.jpg",
+    "static/media/gi.jpg": "/Railway/static/media/gi.90a3dfa3ab7af4ecd31b.jpg",
+    "index.html": "/Railway/index.html",
+    "main.24605d45.css.map": "/Railway/static/css/main.24605d45.css.map",
+    "main.ac2ea702.js.map": "/Railway/static/js/main.ac2ea702.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.24605d45.css",
+    "static/js/main.ac2ea702.js"
+  ]
+}
